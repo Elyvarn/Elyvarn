@@ -434,7 +434,7 @@
   <g>
     <text x="390" y="384" class="lbl">Grid.Mail</text>
     <line x1="480" y1="380" x2="700" y2="380" class="dot"/>
-    <text x="870" y="384" text-anchor="end" class="val" font-size="12">your-email@example.com</text>
+    <text x="870" y="384" text-anchor="end" class="val" font-size="12">*****.com</text>
 
     <text x="390" y="406" class="lbl">Grid.GitHub</text>
     <line x1="480" y1="402" x2="700" y2="402" class="dot"/>
