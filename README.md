@@ -41,7 +41,7 @@
 
 > Build secure software. Understand systems from the inside out. Share knowledge through code and research.
 >
-> **"The only true wisdom is in knowing you know nothing." — Socrates**
+> **"The only true wisdom is in knowing you know nothing."  Socrates**
 
 <br>
 
